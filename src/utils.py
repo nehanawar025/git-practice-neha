@@ -11,4 +11,4 @@ def divide(x,y):
     if y != 0:
         return x / y
     else:
-        print("Cannot divide by 0")
+        print("Cannot divide by 0. Try again with positive number!")
