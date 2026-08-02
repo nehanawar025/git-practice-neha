@@ -1,0 +1,2 @@
+# Project Description
+Simple Calculator is a command-line application developed in Python as part of a fundamental version control assignment. The primary objective of this project is to demonstrate the practical application of essential Git workflows including branching, staging, committing, and merging.
