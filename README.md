@@ -1,11 +1,28 @@
-# Author
-Noshin Nawar Neha
+# Simple Calculator
 
-# Project Title
-Simple Calculator
+A basic command-line calculator built in Python.
 
-# Features
-1. Addition
-2. Subtraction
-3. Multiplication
-4. Division
+
+<br>
+
+## 👤 Author
+**Noshin Nawar Neha**
+
+
+<br>
+
+
+## 🧮 Features
+
+- **Addition** – Add two numbers  
+- **Subtraction** – Subtract one number from another  
+- **Multiplication** – Multiply two numbers  
+- **Division** – Divide one number by another  
+
+
+<br>
+
+
+## 🛠️ Technologies Used
+
+- Python 3
